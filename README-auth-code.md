@@ -9,7 +9,7 @@ For the Settings in this section, on your Auth0 Dashboard vist Applications > Ap
 0. In the Postman request editor, immediately below the URL box, select Authorization.
 0. For Type, select `OAuth 2.0`
 0. For Auth URL, set it to your Auth0 domain (from the Settings tab) and append `/oauth/authorize`
-0. For Access Token URL, use your Auth0 domain and append `/oauth/access_token`
+0. For Access Token URL, use your Auth0 domain and append `/oauth/token`
 0. For Client ID, use your Auth0 Client ID
 0. For Client Secret, use your Auth0 Client Secret
 0. For Scope, set `openid email`
